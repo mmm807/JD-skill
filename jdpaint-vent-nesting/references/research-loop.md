@@ -57,8 +57,9 @@
   - **D. 新批次泛化**：新清单同样流程跑，对比 v4 方法与不同引擎，积累论文数据（多批）。
   - **E. 余料复用制度（usable leftovers）**：用户明确说**等精度彻底稳定后再考虑**（暂缓）；届时做余料编号入库 + 下批当小规格板。
   - **F. 更多角度（22.5° 等）**：文献收益 0.5–8 点、耗时 1.6–30×，低优先。
-  - **G. 论文/专利**：研究成熟 + 用户点头后再写；需要多批实例 + 与 sparrow/Deepnest/PackingSolver/CP-SAT 同实例对比 + 消融；
-    层次评估（2026-12-24）：中文核心/EI 或 SCI Q2–Q3（Applied Sciences/Mathematics/Machines 等）现实，Q1 需方法创新（联合优化模型），顶刊不现实。
+  - **G. 论文（2026-12-24 用户已定）**：**目标 SCI（英文）**；时间不限（几个月到几年均可）；**同意脱敏公开数据**；暂缓项（以后再说）：更多批次清单、2~3 个对比用 LLM 接口、人工基线耗时/成本。
+    需要：多批实例 + 与 sparrow/Deepnest/PackingSolver/CP-SAT 同实例对比 + 消融；层次评估：SCI Q2–Q3（Applied Sciences/Mathematics/Machines/Algorithms 等）现实，
+    Q1（C&IE/IJPR/JIM）需把"大件板联合优化"做成正式模型等创新；顶刊不现实。
 
 ## 5. 同步与收尾纪律
 
