@@ -1,0 +1,133 @@
+{
+  "board_width": 1200,
+  "board_length": 3000,
+  "margin": 16,
+  "trim_margin": 10,
+  "gap": 16,
+  "caliber_allowance": 16,
+  "straight": 100,
+  "edge_width": 320,
+  "split_max": 2960,
+  "step": 20,
+  "cut_off": 10,
+  "kerf_half": 4,
+  "min_leftover": 300,
+  "max_boards": null,
+  "text_scale": 3,
+  "overview_cols": 6,
+  "overview_rows": 2,
+  "overview_gap_x": 380,
+  "overview_gap_y": 1150,
+  "elbows": [
+    {
+      "face": "A",
+      "nominal": 2000,
+      "radius": 380,
+      "quantity": 3,
+      "height": 320,
+      "edges": [
+        "a",
+        "b"
+      ],
+      "desc": "弯头 2000x320 R380"
+    },
+    {
+      "face": "B",
+      "nominal": 1600,
+      "radius": 350,
+      "quantity": 2,
+      "height": 320,
+      "edges": [
+        "c",
+        "d"
+      ],
+      "desc": "弯头 1600x320 R350"
+    },
+    {
+      "face": "C",
+      "nominal": 1000,
+      "radius": 350,
+      "quantity": 1,
+      "height": 320,
+      "edges": [
+        "e",
+        "f"
+      ],
+      "desc": "弯头 1000x320 R350"
+    },
+    {
+      "face": "D",
+      "nominal": 1600,
+      "radius": 250,
+      "quantity": 2,
+      "height": 320,
+      "edges": [
+        "g",
+        "h"
+      ],
+      "desc": "弯头 1600x320 R250"
+    }
+  ],
+  "reducers": [
+    {
+      "face": "E",
+      "big": 2000,
+      "small": 1600,
+      "length": 950,
+      "quantity": 1,
+      "height": 320,
+      "edge": "i",
+      "desc": "变径 2000/1600 长950"
+    },
+    {
+      "face": "F",
+      "big": 1600,
+      "small": 1000,
+      "length": 870,
+      "quantity": 1,
+      "height": 320,
+      "edge": "j",
+      "desc": "变径 1600/1000 长870"
+    },
+    {
+      "face": "G",
+      "big": 2000,
+      "small": 1600,
+      "length": 1110,
+      "quantity": 1,
+      "height": 320,
+      "edge": "k",
+      "desc": "变径 2000/1600 长1110"
+    },
+    {
+      "face": "H",
+      "big": 1600,
+      "small": 1000,
+      "length": 450,
+      "quantity": 1,
+      "height": 320,
+      "edge": "l",
+      "desc": "变径 1600/1000 长450"
+    },
+    {
+      "face": "I",
+      "big": 2000,
+      "small": 1600,
+      "length": 500,
+      "quantity": 1,
+      "height": 320,
+      "edge": "m",
+      "desc": "变径 2000/1600 长500"
+    },
+    {
+      "face": "J",
+      "big": 1600,
+      "small": 1000,
+      "length": 520,
+      "quantity": 1,
+      "height": 320,
+      "edge": "n",
+      "desc": "变径 1600/1000 长520"
+    }
+  ]
+}

@@ -1,0 +1,1355 @@
+{
+ "E01-1": {
+  "letter": "F",
+  "new": "F1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头01 1400×350 R300",
+  "old": "E01-1",
+  "letters": [
+   "F"
+  ]
+ },
+ "E01-2": {
+  "letter": "F",
+  "new": "F2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头01 1400×350 R300",
+  "old": "E01-2",
+  "letters": [
+   "F"
+  ]
+ },
+ "e01o-1": {
+  "letter": "f",
+  "new": "f1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头01 1400×350 R300 外弯 (超板长, 对半切)",
+  "old": "e01o-1",
+  "letters": [
+   "f"
+  ]
+ },
+ "e01o-2": {
+  "letter": "f",
+  "new": "f2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头01 1400×350 R300 外弯 (超板长, 对半切)",
+  "old": "e01o-2",
+  "letters": [
+   "f"
+  ]
+ },
+ "e01i": {
+  "letter": "g",
+  "new": "g1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头01 1400×350 R300 内弯",
+  "old": "e01i",
+  "letters": [
+   "g"
+  ]
+ },
+ "E02-1": {
+  "letter": "G",
+  "new": "G1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头02 1800×350 R300",
+  "old": "E02-1",
+  "letters": [
+   "G"
+  ]
+ },
+ "E02-2": {
+  "letter": "G",
+  "new": "G2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头02 1800×350 R300",
+  "old": "E02-2",
+  "letters": [
+   "G"
+  ]
+ },
+ "e02o-1": {
+  "letter": "h",
+  "new": "h1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头02 1800×350 R300 外弯 (超板长, 对半切)",
+  "old": "e02o-1",
+  "letters": [
+   "h"
+  ]
+ },
+ "e02o-2": {
+  "letter": "h",
+  "new": "h2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头02 1800×350 R300 外弯 (超板长, 对半切)",
+  "old": "e02o-2",
+  "letters": [
+   "h"
+  ]
+ },
+ "e02i": {
+  "letter": "i",
+  "new": "i1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头02 1800×350 R300 内弯",
+  "old": "e02i",
+  "letters": [
+   "i"
+  ]
+ },
+ "E03-1": {
+  "letter": "H",
+  "new": "H1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头03 1200×350 R300",
+  "old": "E03-1",
+  "letters": [
+   "H"
+  ]
+ },
+ "E03-2": {
+  "letter": "H",
+  "new": "H2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头03 1200×350 R300",
+  "old": "E03-2",
+  "letters": [
+   "H"
+  ]
+ },
+ "e03o-1": {
+  "letter": "j",
+  "new": "j1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头03 1200×350 R300 外弯 (超板长, 对半切)",
+  "old": "e03o-1",
+  "letters": [
+   "j"
+  ]
+ },
+ "e03o-2": {
+  "letter": "j",
+  "new": "j2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头03 1200×350 R300 外弯 (超板长, 对半切)",
+  "old": "e03o-2",
+  "letters": [
+   "j"
+  ]
+ },
+ "e03i": {
+  "letter": "k",
+  "new": "k1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头03 1200×350 R300 内弯",
+  "old": "e03i",
+  "letters": [
+   "k"
+  ]
+ },
+ "E04": {
+  "letter": "I",
+  "new": "I1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头04 1000×350 R300",
+  "old": "E04",
+  "letters": [
+   "I"
+  ]
+ },
+ "e04o": {
+  "letter": "l",
+  "new": "l1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头04 1000×350 R300 外弯",
+  "old": "e04o",
+  "letters": [
+   "l"
+  ]
+ },
+ "e04i": {
+  "letter": "m",
+  "new": "m1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头04 1000×350 R300 内弯",
+  "old": "e04i",
+  "letters": [
+   "m"
+  ]
+ },
+ "E05-1": {
+  "letter": "J",
+  "new": "J1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头05 1600×400 R200",
+  "old": "E05-1",
+  "letters": [
+   "J"
+  ]
+ },
+ "E05-2": {
+  "letter": "J",
+  "new": "J2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头05 1600×400 R200",
+  "old": "E05-2",
+  "letters": [
+   "J"
+  ]
+ },
+ "e05o-1": {
+  "letter": "n",
+  "new": "n1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头05 1600×400 R200 外弯 (超板长, 对半切)",
+  "old": "e05o-1",
+  "letters": [
+   "n"
+  ]
+ },
+ "e05o-2": {
+  "letter": "n",
+  "new": "n2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头05 1600×400 R200 外弯 (超板长, 对半切)",
+  "old": "e05o-2",
+  "letters": [
+   "n"
+  ]
+ },
+ "e05i": {
+  "letter": "o",
+  "new": "o1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头05 1600×400 R200 内弯",
+  "old": "e05i",
+  "letters": [
+   "o"
+  ]
+ },
+ "E06-1": {
+  "letter": "K",
+  "new": "K1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头06 1400×400 R300",
+  "old": "E06-1",
+  "letters": [
+   "K"
+  ]
+ },
+ "E06-2": {
+  "letter": "K",
+  "new": "K2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头06 1400×400 R300",
+  "old": "E06-2",
+  "letters": [
+   "K"
+  ]
+ },
+ "e06o-1": {
+  "letter": "p",
+  "new": "p1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头06 1400×400 R300 外弯 (超板长, 对半切)",
+  "old": "e06o-1",
+  "letters": [
+   "p"
+  ]
+ },
+ "e06o-2": {
+  "letter": "p",
+  "new": "p2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头06 1400×400 R300 外弯 (超板长, 对半切)",
+  "old": "e06o-2",
+  "letters": [
+   "p"
+  ]
+ },
+ "e06i": {
+  "letter": "q",
+  "new": "q1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头06 1400×400 R300 内弯",
+  "old": "e06i",
+  "letters": [
+   "q"
+  ]
+ },
+ "E07-1": {
+  "letter": "L",
+  "new": "L1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头07 1800×350 R320",
+  "old": "E07-1",
+  "letters": [
+   "L"
+  ]
+ },
+ "E07-2": {
+  "letter": "L",
+  "new": "L2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头07 1800×350 R320",
+  "old": "E07-2",
+  "letters": [
+   "L"
+  ]
+ },
+ "e07o-1": {
+  "letter": "r",
+  "new": "r1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头07 1800×350 R320 外弯 (超板长, 对半切)",
+  "old": "e07o-1",
+  "letters": [
+   "r"
+  ]
+ },
+ "e07o-2": {
+  "letter": "r",
+  "new": "r2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头07 1800×350 R320 外弯 (超板长, 对半切)",
+  "old": "e07o-2",
+  "letters": [
+   "r"
+  ]
+ },
+ "e07i": {
+  "letter": "s",
+  "new": "s1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头07 1800×350 R320 内弯",
+  "old": "e07i",
+  "letters": [
+   "s"
+  ]
+ },
+ "E08": {
+  "letter": "M",
+  "new": "M1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头08 1000×300 R290",
+  "old": "E08",
+  "letters": [
+   "M"
+  ]
+ },
+ "e08o": {
+  "letter": "t",
+  "new": "t1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头08 1000×300 R290 外弯",
+  "old": "e08o",
+  "letters": [
+   "t"
+  ]
+ },
+ "e08i": {
+  "letter": "u",
+  "new": "u1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头08 1000×300 R290 内弯",
+  "old": "e08i",
+  "letters": [
+   "u"
+  ]
+ },
+ "E09": {
+  "letter": "N",
+  "new": "N1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头09 1000×350 R350",
+  "old": "E09",
+  "letters": [
+   "N"
+  ]
+ },
+ "e09o": {
+  "letter": "v",
+  "new": "v1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头09 1000×350 R350 外弯",
+  "old": "e09o",
+  "letters": [
+   "v"
+  ]
+ },
+ "e09i": {
+  "letter": "w",
+  "new": "w1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头09 1000×350 R350 内弯",
+  "old": "e09i",
+  "letters": [
+   "w"
+  ]
+ },
+ "E10-1": {
+  "letter": "O",
+  "new": "O1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头10 1400×400 R370",
+  "old": "E10-1",
+  "letters": [
+   "O"
+  ]
+ },
+ "E10-2": {
+  "letter": "O",
+  "new": "O2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头10 1400×400 R370",
+  "old": "E10-2",
+  "letters": [
+   "O"
+  ]
+ },
+ "e10o-1": {
+  "letter": "x",
+  "new": "x1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头10 1400×400 R370 外弯 (超板长, 对半切)",
+  "old": "e10o-1",
+  "letters": [
+   "x"
+  ]
+ },
+ "e10o-2": {
+  "letter": "x",
+  "new": "x2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头10 1400×400 R370 外弯 (超板长, 对半切)",
+  "old": "e10o-2",
+  "letters": [
+   "x"
+  ]
+ },
+ "e10i": {
+  "letter": "y",
+  "new": "y1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头10 1400×400 R370 内弯",
+  "old": "e10i",
+  "letters": [
+   "y"
+  ]
+ },
+ "E11-1": {
+  "letter": "P",
+  "new": "P1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头11 1200×450 R150",
+  "old": "E11-1",
+  "letters": [
+   "P"
+  ]
+ },
+ "E11-2": {
+  "letter": "P",
+  "new": "P2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头11 1200×450 R150",
+  "old": "E11-2",
+  "letters": [
+   "P"
+  ]
+ },
+ "e11o": {
+  "letter": "z",
+  "new": "z1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头11 1200×450 R150 外弯",
+  "old": "e11o",
+  "letters": [
+   "z"
+  ]
+ },
+ "e11i": {
+  "letter": "aa",
+  "new": "aa1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头11 1200×450 R150 内弯",
+  "old": "e11i",
+  "letters": [
+   "aa"
+  ]
+ },
+ "E12-1": {
+  "letter": "Q",
+  "new": "Q1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头12 1400×400 R320",
+  "old": "E12-1",
+  "letters": [
+   "Q"
+  ]
+ },
+ "E12-2": {
+  "letter": "Q",
+  "new": "Q2",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头12 1400×400 R320",
+  "old": "E12-2",
+  "letters": [
+   "Q"
+  ]
+ },
+ "e12o-1": {
+  "letter": "ab",
+  "new": "ab1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头12 1400×400 R320 外弯 (超板长, 对半切)",
+  "old": "e12o-1",
+  "letters": [
+   "ab"
+  ]
+ },
+ "e12o-2": {
+  "letter": "ab",
+  "new": "ab2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头12 1400×400 R320 外弯 (超板长, 对半切)",
+  "old": "e12o-2",
+  "letters": [
+   "ab"
+  ]
+ },
+ "e12i": {
+  "letter": "ac",
+  "new": "ac1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头12 1400×400 R320 内弯",
+  "old": "e12i",
+  "letters": [
+   "ac"
+  ]
+ },
+ "E13": {
+  "letter": "R",
+  "new": "R1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头13 1000×300 R300",
+  "old": "E13",
+  "letters": [
+   "R"
+  ]
+ },
+ "e13o": {
+  "letter": "ad",
+  "new": "ad1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头13 1000×300 R300 外弯",
+  "old": "e13o",
+  "letters": [
+   "ad"
+  ]
+ },
+ "e13i": {
+  "letter": "ae",
+  "new": "ae1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头13 1000×300 R300 内弯",
+  "old": "e13i",
+  "letters": [
+   "ae"
+  ]
+ },
+ "E14": {
+  "letter": "S",
+  "new": "S1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "弯头14 1000×300 R250",
+  "old": "E14",
+  "letters": [
+   "S"
+  ]
+ },
+ "e14o": {
+  "letter": "af",
+  "new": "af1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头14 1000×300 R250 外弯",
+  "old": "e14o",
+  "letters": [
+   "af"
+  ]
+ },
+ "e14i": {
+  "letter": "ag",
+  "new": "ag1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "弯头14 1000×300 R250 内弯",
+  "old": "e14i",
+  "letters": [
+   "ag"
+  ]
+ },
+ "R01": {
+  "letter": "T",
+  "new": "T1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径01 1200×350/1000×350 L740",
+  "old": "R01",
+  "letters": [
+   "T"
+  ]
+ },
+ "r01": {
+  "letter": "ah",
+  "new": "ah1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径01 1200×350/1000×350 L740 两侧",
+  "old": "r01",
+  "letters": [
+   "ah"
+  ]
+ },
+ "R02": {
+  "letter": "U",
+  "new": "U1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径02 1200×350/1000×350 L190",
+  "old": "R02",
+  "letters": [
+   "U"
+  ]
+ },
+ "r02": {
+  "letter": "ai",
+  "new": "ai1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径02 1200×350/1000×350 L190 两侧",
+  "old": "r02",
+  "letters": [
+   "ai"
+  ]
+ },
+ "R03": {
+  "letter": "V",
+  "new": "V1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径03 1000×350/800×350 L740",
+  "old": "R03",
+  "letters": [
+   "V"
+  ]
+ },
+ "r03": {
+  "letter": "aj",
+  "new": "aj1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径03 1000×350/800×350 L740 两侧",
+  "old": "r03",
+  "letters": [
+   "aj"
+  ]
+ },
+ "R04": {
+  "letter": "W",
+  "new": "W1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径04 1000×350/800×350 L740",
+  "old": "R04",
+  "letters": [
+   "W"
+  ]
+ },
+ "r04": {
+  "letter": "ak",
+  "new": "ak1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径04 1000×350/800×350 L740 两侧",
+  "old": "r04",
+  "letters": [
+   "ak"
+  ]
+ },
+ "R05": {
+  "letter": "X",
+  "new": "X1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径05 1600×350/1200×350 L300",
+  "old": "R05",
+  "letters": [
+   "X"
+  ]
+ },
+ "r05": {
+  "letter": "al",
+  "new": "al1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径05 1600×350/1200×350 L300 两侧",
+  "old": "r05",
+  "letters": [
+   "al"
+  ]
+ },
+ "R06": {
+  "letter": "Y",
+  "new": "Y1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径06 1200×350/1000×350 L400",
+  "old": "R06",
+  "letters": [
+   "Y"
+  ]
+ },
+ "r06": {
+  "letter": "am",
+  "new": "am1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径06 1200×350/1000×350 L400 两侧",
+  "old": "r06",
+  "letters": [
+   "am"
+  ]
+ },
+ "R07": {
+  "letter": "Z",
+  "new": "Z1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径07 1000×350/800×350 L1130",
+  "old": "R07",
+  "letters": [
+   "Z"
+  ]
+ },
+ "r07": {
+  "letter": "an",
+  "new": "an1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径07 1000×350/800×350 L1130 两侧",
+  "old": "r07",
+  "letters": [
+   "an"
+  ]
+ },
+ "R08": {
+  "letter": "AA",
+  "new": "AA1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径08 1400×350/1000×350 L620",
+  "old": "R08",
+  "letters": [
+   "AA"
+  ]
+ },
+ "r08": {
+  "letter": "ao",
+  "new": "ao1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径08 1400×350/1000×350 L620 两侧",
+  "old": "r08",
+  "letters": [
+   "ao"
+  ]
+ },
+ "R09": {
+  "letter": "AB",
+  "new": "AB1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径09 1000×350/800×350 L570",
+  "old": "R09",
+  "letters": [
+   "AB"
+  ]
+ },
+ "r09": {
+  "letter": "ap",
+  "new": "ap1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径09 1000×350/800×350 L570 两侧",
+  "old": "r09",
+  "letters": [
+   "ap"
+  ]
+ },
+ "R10": {
+  "letter": "AC",
+  "new": "AC1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径10 1000×350/800×350 L400",
+  "old": "R10",
+  "letters": [
+   "AC"
+  ]
+ },
+ "r10": {
+  "letter": "aq",
+  "new": "aq1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径10 1000×350/800×350 L400 两侧",
+  "old": "r10",
+  "letters": [
+   "aq"
+  ]
+ },
+ "R11": {
+  "letter": "AD",
+  "new": "AD1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径11 1000×350/800×350 L390",
+  "old": "R11",
+  "letters": [
+   "AD"
+  ]
+ },
+ "r11": {
+  "letter": "ar",
+  "new": "ar1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径11 1000×350/800×350 L390 两侧",
+  "old": "r11",
+  "letters": [
+   "ar"
+  ]
+ },
+ "R12": {
+  "letter": "AE",
+  "new": "AE1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径12 1400×400/1000×400 L500",
+  "old": "R12",
+  "letters": [
+   "AE"
+  ]
+ },
+ "r12": {
+  "letter": "as",
+  "new": "as1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径12 1400×400/1000×400 L500 两侧",
+  "old": "r12",
+  "letters": [
+   "as"
+  ]
+ },
+ "R13": {
+  "letter": "AF",
+  "new": "AF1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径13 1400×400/1200×400 L720",
+  "old": "R13",
+  "letters": [
+   "AF"
+  ]
+ },
+ "r13": {
+  "letter": "at",
+  "new": "at1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径13 1400×400/1200×400 L720 两侧",
+  "old": "r13",
+  "letters": [
+   "at"
+  ]
+ },
+ "R14": {
+  "letter": "AG",
+  "new": "AG1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径14 1200×300/1100×300 L430",
+  "old": "R14",
+  "letters": [
+   "AG"
+  ]
+ },
+ "r14": {
+  "letter": "au",
+  "new": "au1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径14 1200×300/1100×300 L430 两侧",
+  "old": "r14",
+  "letters": [
+   "au"
+  ]
+ },
+ "R15": {
+  "letter": "AH",
+  "new": "AH1",
+  "kind": "face",
+  "src": "风管",
+  "desc": "变径15 1000×300/700×300 L500 右平",
+  "old": "R15",
+  "letters": [
+   "AH"
+  ]
+ },
+ "r15l": {
+  "letter": "av",
+  "new": "av1",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径15 1000×300/700×300 L500 右平 左侧边(右平)",
+  "old": "r15l",
+  "letters": [
+   "av"
+  ]
+ },
+ "r15r": {
+  "letter": "av",
+  "new": "av2",
+  "kind": "edge",
+  "src": "风管",
+  "desc": "变径15 1000×300/700×300 L500 右平 右侧边(直边)",
+  "old": "r15r",
+  "letters": [
+   "av"
+  ]
+ },
+ "A-1": {
+  "letter": "A",
+  "new": "A1",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通A 1800/1600/1200 R300 L2000 上盖",
+  "old": "A-1",
+  "letters": [
+   "A"
+  ]
+ },
+ "A-2": {
+  "letter": "A",
+  "new": "A2",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通A 1800/1600/1200 R300 L2000 上盖",
+  "old": "A-2",
+  "letters": [
+   "A"
+  ]
+ },
+ "AM-1": {
+  "letter": "A",
+  "new": "A3",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通A 1800/1600/1200 R300 L2000 下盖(镜像)",
+  "old": "AM-1",
+  "letters": [
+   "A"
+  ]
+ },
+ "AM-2": {
+  "letter": "A",
+  "new": "A4",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通A 1800/1600/1200 R300 L2000 下盖(镜像)",
+  "old": "AM-2",
+  "letters": [
+   "A"
+  ]
+ },
+ "a1": {
+  "letter": "a",
+  "new": "a1",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通A 1800/1600/1200 边1（左1800 → 上1600（R 过渡）） 150.0+212.1+150.0=512.1 折点 150.0/362.1",
+  "old": "a1",
+  "letters": [
+   "a"
+  ]
+ },
+ "a2": {
+  "letter": "a",
+  "new": "a2",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通A 1800/1600/1200 边2（上1600 → 右1200（肩部）） 600.0+72.0=672.0 折点 600.0",
+  "old": "a2",
+  "letters": [
+   "a"
+  ]
+ },
+ "a3": {
+  "letter": "a",
+  "new": "a3",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通A 1800/1600/1200 边3（右1200 → 左1800（非口侧）） 72.0+1803.1+150.0=2025.1 折点 72.0/1875.1",
+  "old": "a3",
+  "letters": [
+   "a"
+  ]
+ },
+ "B": {
+  "letter": "B",
+  "new": "B1",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通B 1200/800/800 R300 L1200 上盖",
+  "old": "B",
+  "letters": [
+   "B"
+  ]
+ },
+ "BM": {
+  "letter": "B",
+  "new": "B2",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通B 1200/800/800 R300 L1200 下盖(镜像)",
+  "old": "BM",
+  "letters": [
+   "B"
+  ]
+ },
+ "b1": {
+  "letter": "b",
+  "new": "b1",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通B 1200/800/800 边1（下1200 → 右800（R 过渡）） 150.0+212.1+150.0=512.1 折点 150.0/362.1",
+  "old": "b1",
+  "letters": [
+   "b"
+  ]
+ },
+ "b2": {
+  "letter": "b",
+  "new": "b2",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通B 1200/800/800 边2（右800 → 上800（肩部）） 500.0+72.0=572.0 折点 500.0",
+  "old": "b2",
+  "letters": [
+   "b"
+  ]
+ },
+ "b3": {
+  "letter": "b",
+  "new": "b3",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通B 1200/800/800 边3（上800 → 下1200（非口侧）） 72.0+998.2+150.0=1220.2 折点 72.0/1070.2",
+  "old": "b3",
+  "letters": [
+   "b"
+  ]
+ },
+ "C-1": {
+  "letter": "C",
+  "new": "C1",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通C 1800/1000/1800 R300 L1628 上盖",
+  "old": "C-1",
+  "letters": [
+   "C"
+  ]
+ },
+ "C-2": {
+  "letter": "C",
+  "new": "C2",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通C 1800/1000/1800 R300 L1628 上盖",
+  "old": "C-2",
+  "letters": [
+   "C"
+  ]
+ },
+ "CM-1": {
+  "letter": "C",
+  "new": "C3",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通C 1800/1000/1800 R300 L1628 下盖(镜像)",
+  "old": "CM-1",
+  "letters": [
+   "C"
+  ]
+ },
+ "CM-2": {
+  "letter": "C",
+  "new": "C4",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通C 1800/1000/1800 R300 L1628 下盖(镜像)",
+  "old": "CM-2",
+  "letters": [
+   "C"
+  ]
+ },
+ "c1": {
+  "letter": "c",
+  "new": "c1",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通C 1800/1000/1800 边1（下1800 → 右1000（R 过渡）） 150.0+212.1+150.0=512.1 折点 150.0/362.1",
+  "old": "c1",
+  "letters": [
+   "c"
+  ]
+ },
+ "c2": {
+  "letter": "c",
+  "new": "c2",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通C 1800/1000/1800 边2（右1000 → 上1800（肩部）） 300.0+300.0=600.0 折点 300.0",
+  "old": "c2",
+  "letters": [
+   "c"
+  ]
+ },
+ "c3": {
+  "letter": "c",
+  "new": "c3",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通C 1800/1000/1800 边3（上1800 → 下1800（非口侧直边）） 1628.0=1628.0 折点 无",
+  "old": "c3",
+  "letters": [
+   "c"
+  ]
+ },
+ "D-1": {
+  "letter": "D",
+  "new": "D1",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通D 1800/1000/1400 R300 L1400 上盖",
+  "old": "D-1",
+  "letters": [
+   "D"
+  ]
+ },
+ "D-2": {
+  "letter": "D",
+  "new": "D2",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通D 1800/1000/1400 R300 L1400 上盖",
+  "old": "D-2",
+  "letters": [
+   "D"
+  ]
+ },
+ "DM-1": {
+  "letter": "D",
+  "new": "D3",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通D 1800/1000/1400 R300 L1400 下盖(镜像)",
+  "old": "DM-1",
+  "letters": [
+   "D"
+  ]
+ },
+ "DM-2": {
+  "letter": "D",
+  "new": "D4",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通D 1800/1000/1400 R300 L1400 下盖(镜像)",
+  "old": "DM-2",
+  "letters": [
+   "D"
+  ]
+ },
+ "d1": {
+  "letter": "d",
+  "new": "d1",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通D 1800/1000/1400 边1（下1800 → 左1000（R 过渡）） 150.0+212.1+150.0=512.1 折点 150.0/362.1",
+  "old": "d1",
+  "letters": [
+   "d"
+  ]
+ },
+ "d2": {
+  "letter": "d",
+  "new": "d2",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通D 1800/1000/1400 边2（左1000 → 上1400（肩部）） 500.0+72.0=572.0 折点 500.0",
+  "old": "d2",
+  "letters": [
+   "d"
+  ]
+ },
+ "d3": {
+  "letter": "d",
+  "new": "d3",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通D 1800/1000/1400 边3（上1400 → 下1800（非口侧）） 72.0+1194.9+150.0=1416.9 折点 72.0/1266.9",
+  "old": "d3",
+  "letters": [
+   "d"
+  ]
+ },
+ "E-1": {
+  "letter": "E",
+  "new": "E1",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通E 1400/1200/1200 R300 L1600 上盖",
+  "old": "E-1",
+  "letters": [
+   "E"
+  ]
+ },
+ "E-2": {
+  "letter": "E",
+  "new": "E2",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通E 1400/1200/1200 R300 L1600 上盖",
+  "old": "E-2",
+  "letters": [
+   "E"
+  ]
+ },
+ "EM-1": {
+  "letter": "E",
+  "new": "E3",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通E 1400/1200/1200 R300 L1600 下盖(镜像)",
+  "old": "EM-1",
+  "letters": [
+   "E"
+  ]
+ },
+ "EM-2": {
+  "letter": "E",
+  "new": "E4",
+  "kind": "face",
+  "src": "三通",
+  "desc": "三通E 1400/1200/1200 R300 L1600 下盖(镜像)",
+  "old": "EM-2",
+  "letters": [
+   "E"
+  ]
+ },
+ "e1": {
+  "letter": "e",
+  "new": "e1",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通E 1400/1200/1200 边1（左1400 → 上1200（R 过渡）） 150.0+212.1+150.0=512.1 折点 150.0/362.1",
+  "old": "e1",
+  "letters": [
+   "e"
+  ]
+ },
+ "e2": {
+  "letter": "e",
+  "new": "e2",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通E 1400/1200/1200 边2（上1200 → 右1200（肩部）） 400.0+72.0=472.0 折点 400.0",
+  "old": "e2",
+  "letters": [
+   "e"
+  ]
+ },
+ "e3": {
+  "letter": "e",
+  "new": "e3",
+  "kind": "edge",
+  "src": "三通",
+  "desc": "三通E 1400/1200/1200 边3（右1200 → 左1400（非口侧）） 72.0+1381.6+150.0=1603.6 折点 72.0/1453.6",
+  "old": "e3",
+  "letters": [
+   "e"
+  ]
+ }
+}
